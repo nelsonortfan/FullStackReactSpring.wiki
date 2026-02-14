@@ -31,4 +31,12 @@ Start the Application, you will see the Window with the message of running:
 
 <img width="1915" height="500" alt="imagen" src="https://github.com/user-attachments/assets/b01dd94c-1331-4497-8bfb-ecfacfd68638" />
 
+Now, to validate that the backend is running access to the endpoint using Get Method:
+
+_**http://localhost:8080/api/cars**_
+
+You will see the following output:
+
+<img width="861" height="500" alt="imagen" src="https://github.com/user-attachments/assets/54684c9e-ce05-4f52-86a9-1aa442e5ef6e" />
+
 
