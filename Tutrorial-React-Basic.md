@@ -40,6 +40,9 @@ See the App working:
 
 <img width="1407" height="650" alt="imagen" src="https://github.com/user-attachments/assets/98a2a3aa-bd35-4061-b766-f641d4f3b212" />
 
+In case that Mozilla Firefox has some issues with the page, set the file vite.config.js like this:
+
+<img width="1226" height="450" alt="imagen" src="https://github.com/user-attachments/assets/f24347c2-5507-46fe-8a01-08c0ba3e5fd1" />
 
 
 
