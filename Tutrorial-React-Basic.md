@@ -28,8 +28,17 @@ When it finishes, you can access to the App with the url:
 
 <img width="1213" height="500" alt="imagen" src="https://github.com/user-attachments/assets/59e4eb57-f0cc-45a8-9ff6-61f39dc71a55" />
 
-Go to the url:
+Open the project in VS Code:
 
+<img width="1172" height="480" alt="imagen" src="https://github.com/user-attachments/assets/e0e9aa6a-a678-4caa-9c52-e4252cbeb6f2" />
+
+In the command terminal, install the packages with **`npm install`** and then start the App with **`npm run dev`**:
+
+<img width="1057" height="350" alt="imagen" src="https://github.com/user-attachments/assets/491280bf-4f36-4a21-af1a-ca6bcd4432f8" />
+
+See the App working:
+
+<img width="1407" height="650" alt="imagen" src="https://github.com/user-attachments/assets/98a2a3aa-bd35-4061-b766-f641d4f3b212" />
 
 
 
