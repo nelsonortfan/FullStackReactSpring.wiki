@@ -17,3 +17,18 @@ Then you can enter data inside the database using a client and see it:
 
 <img width="1918" height="500" alt="imagen" src="https://github.com/user-attachments/assets/c3c7a9ba-416b-4eec-a70e-bfa1d2eac7b7" />
  
+# Spring Boot Application
+
+In this case we will use a Backend that is already built with the only configuration that is to disable the security in the endpoints. In that way, open the **SecurityConfig** class and do the following changes in the method **filterChain**:
+
+<img width="1918" height="500" alt="imagen" src="https://github.com/user-attachments/assets/27c3ab6f-b4af-4149-bac3-f4bd0d5c67fe" />
+
+The project used works with JDK 17 and Gradle. This is the configuration used in Intellij:
+
+<img width="1406" height="600" alt="imagen" src="https://github.com/user-attachments/assets/6591bf93-373e-4517-869c-8f37fddf90d2" />
+
+Start the Application, you will see the Window with the message of running:
+
+<img width="1915" height="500" alt="imagen" src="https://github.com/user-attachments/assets/b01dd94c-1331-4497-8bfb-ecfacfd68638" />
+
+
