@@ -2,7 +2,6 @@
 
 In this section we will set up the backend with the DB and the Spring Boot Application. For the moment we will disable the security and later with the Front End it will be enabled again.
 
-
 # Database Maria DB
 
 We can create our database using Docker with the following command:
@@ -37,6 +36,6 @@ _**http://localhost:8080/api/cars**_
 
 You will see the following output:
 
-<img width="861" height="500" alt="imagen" src="https://github.com/user-attachments/assets/54684c9e-ce05-4f52-86a9-1aa442e5ef6e" />
+<img width="861" height="550" alt="imagen" src="https://github.com/user-attachments/assets/54684c9e-ce05-4f52-86a9-1aa442e5ef6e" />
 
 
