@@ -2,4 +2,4 @@
 
 ## Content
 
-1. [Setting Backend] (https://github.com/nelsonortfan/FullStackReactSpring/wiki/Setting-Backend-Spring-Boot)
+1. [Setting Backend](https://github.com/nelsonortfan/FullStackReactSpring/wiki/Setting-Backend-Spring-Boot)
